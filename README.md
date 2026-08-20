@@ -1,0 +1,11 @@
+# dsh-uv-index · 紫外线防护
+
+## 工具
+
+- `uv_index`：紫外线防护：按参数精确计算，返回明确建议。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-uv-index
+```
